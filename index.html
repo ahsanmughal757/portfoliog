@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Alex Rivera — Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Gradient mesh bg -->
+<div class="mesh" aria-hidden="true"></div>
+
+<!-- ── NAV ──────────────────────────────── -->
+<nav>
+  <a href="#" class="nav-logo">
+    <span></span>
+    Alex Rivera
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+    <span class="theme-icon" id="themeIcon">☀️</span>
+    <span id="themeLabel">Light</span>
+  </button>
+</nav>
+
+<!-- ── HERO ──────────────────────────────── -->
+<section id="hero">
+  <div class="wrapper">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <p class="hero-eyebrow">Available for hire</p>
+        <h1 class="hero-name">
+          Alex Rivera<span class="cursor"></span>
+        </h1>
+        <p class="hero-role">
+          Full-Stack Developer &amp; <span class="highlight">UI Engineer</span>
+        </p>
+        <p class="hero-desc">
+          I build fast, accessible, and beautifully crafted digital products.
+          Turning complex problems into elegant solutions with modern tech.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            View my work
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="avatar-ring">
+          <div class="avatar-img">🧑‍💻</div>
+        </div>
+
+        <div class="float-badge badge-1">
+          <span class="dot" style="background:#22c55e;box-shadow:0 0 8px #22c55e"></span>
+          Open to work
+        </div>
+        <div class="float-badge badge-2">
+          ⚡ 5+ years exp
+        </div>
+        <div class="float-badge badge-3">
+          🚀 20+ projects shipped
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ──────────────────────────────── -->
+<section id="about">
+  <div class="wrapper">
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="section-header">
+          <p class="section-label">// about</p>
+          <h2 class="section-title">Crafting code<br/>with intention</h2>
+        </div>
+        <p>
+          Hey! I'm Alex, a <strong>full-stack engineer</strong> based in San Francisco with a passion for building products that people love. I care deeply about performance, accessibility, and the micro-details that separate good from great.
+        </p>
+        <p>
+          When I'm not pushing pixels or architecting APIs, you'll find me contributing to open source, exploring design systems, or experimenting with generative art.
+        </p>
+
+        <div class="stats-row">
+          <div class="stat-item">
+            <div class="stat-num">5<span>+</span></div>
+            <div class="stat-label">Years coding</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">20<span>+</span></div>
+            <div class="stat-label">Projects shipped</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">12<span>k</span></div>
+            <div class="stat-label">GitHub stars</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="section-label" style="margin-bottom:1.2rem">// tech stack</p>
+        <div class="skills-cloud">
+          <span class="skill-tag active">TypeScript</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Next.js</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Go</span>
+          <span class="skill-tag">PostgreSQL</span>
+          <span class="skill-tag">Redis</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">Kubernetes</span>
+          <span class="skill-tag">AWS</span>
+          <span class="skill-tag">GraphQL</span>
+          <span class="skill-tag">Figma</span>
+          <span class="skill-tag">Tailwind</span>
+          <span class="skill-tag">Prisma</span>
+          <span class="skill-tag">Rust</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROJECTS ───────────────────────────── -->
+<section id="projects">
+  <div class="wrapper">
+    <div class="section-header">
+      <p class="section-label">// selected work</p>
+      <h2 class="section-title">Things I've built</h2>
+      <p class="section-sub">A curated selection of projects that I'm proud of — from side experiments to production systems.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Featured -->
+      <div class="project-card featured reveal">
+        <span class="project-emoji">🌐</span>
+        <span class="project-tag">⭐ Featured</span>
+        <h3 class="project-name">NovaDash — Real-time Analytics</h3>
+        <p class="project-desc">A full-scale analytics platform processing 2M+ events/day. Built with a Kafka pipeline, React dashboards, and websocket-powered live updates. Reduced customer reporting time by 60%.</p>
+        <div class="project-footer">
+          <div class="project-tech">
+            <span class="tech-pill">React</span>
+            <span class="tech-pill">Kafka</span>
+            <span class="tech-pill">Go</span>
+            <span class="tech-pill">PostgreSQL</span>
+            <span class="tech-pill">WebSockets</span>
+          </div>
+          <a class="project-link" href="#">View case study →</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1">
+        <span class="project-emoji">🤖</span>
+        <span class="project-tag pop">AI</span>
+        <h3 class="project-name">CodeLens AI</h3>
+        <p class="project-desc">VS Code extension using LLMs to provide intelligent code review, refactoring suggestions, and test generation directly in your editor.</p>
+        <div class="project-footer">
+          <div class="project-tech">
+            <span class="tech-pill">TypeScript</span>
+            <span class="tech-pill">OpenAI API</span>
+            <span class="tech-pill">VSCode</span>
+          </div>
+          <a class="project-link" href="#">GitHub →</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2">
+        <span class="project-emoji">🔐</span>
+        <span class="project-tag">Infra</span>
+        <h3 class="project-name">VaultKit</h3>
+        <p class="project-desc">Open-source secrets management CLI and SDK for teams. Zero-config encryption, team sharing, and CI/CD integration. 8k+ npm downloads/week.</p>
+        <div class="project-footer">
+          <div class="project-tech">
+            <span class="tech-pill">Node.js</span>
+            <span class="tech-pill">Rust</span>
+            <span class="tech-pill">SQLite</span>
+          </div>
+          <a class="project-link" href="#">npm →</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-3">
+        <span class="project-emoji">🎨</span>
+        <span class="project-tag">Design</span>
+        <h3 class="project-name">Palette OS</h3>
+        <p class="project-desc">Design token management system with real-time collaboration, theme generation, and Figma + code sync. Used by 300+ design teams.</p>
+        <div class="project-footer">
+          <div class="project-tech">
+            <span class="tech-pill">Next.js</span>
+            <span class="tech-pill">Figma API</span>
+            <span class="tech-pill">Redis</span>
+          </div>
+          <a class="project-link" href="#">Live demo →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── EXPERIENCE ─────────────────────────── -->
+<section id="experience">
+  <div class="wrapper">
+    <div class="section-header">
+      <p class="section-label">// experience</p>
+      <h2 class="section-title">Where I've worked</h2>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2022 — Present</div>
+        <div class="timeline-role">Senior Frontend Engineer</div>
+        <div class="timeline-company">Stripe · San Francisco, CA</div>
+        <p class="timeline-desc">
+          Led the redesign of the Stripe Dashboard's reporting suite. Built accessible, performant React components and design system contributions used across 4 product teams.
+        </p>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-1">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2020 — 2022</div>
+        <div class="timeline-role">Full-Stack Engineer</div>
+        <div class="timeline-company">Vercel · Remote</div>
+        <p class="timeline-desc">
+          Worked on the Next.js core team improving build performance, ISR, and the Edge Runtime. Authored 12 RFCs and contributed 400+ commits to the framework.
+        </p>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-2">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2018 — 2020</div>
+        <div class="timeline-role">Software Engineer</div>
+        <div class="timeline-company">Figma · San Francisco, CA</div>
+        <p class="timeline-desc">
+          Helped ship multiplayer components for the Figma Editor including cursor presence, live commenting, and conflict resolution algorithms in the canvas rendering engine.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ────────────────────────────── -->
+<section id="contact">
+  <div class="wrapper">
+    <div class="contact-inner">
+      <div>
+        <p class="section-label">// contact</p>
+        <h2 class="section-title">Let's build<br/>something great</h2>
+        <p class="section-sub">
+          Whether you have a project in mind, a job opportunity, or just want to say hello — my inbox is always open.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:alex@example.com" class="contact-link">
+            <span class="contact-link-icon">✉️</span>
+            alex@example.com
+          </a>
+          <a href="https://github.com" class="contact-link" target="_blank">
+            <span class="contact-link-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.419 2.865 8.166 6.839 9.489.5.091.682-.217.682-.482 0-.237-.009-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.455-1.157-1.11-1.465-1.11-1.465-.908-.62.069-.608.069-.608 1.003.07 1.531 1.031 1.531 1.031.892 1.529 2.341 1.088 2.912.832.091-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.682-.103-.254-.446-1.27.098-2.646 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.376.202 2.392.1 2.646.64.698 1.028 1.591 1.028 2.682 0 3.841-2.337 4.687-4.565 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48A10.019 10.019 0 0022 12c0-5.523-4.477-10-10-10z"/></svg>
+            </span>
+            github.com/alexrivera
+          </a>
+          <a href="https://linkedin.com" class="contact-link" target="_blank">
+            <span class="contact-link-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </span>
+            linkedin.com/in/alexrivera
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="your@email.com" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Tell me about your project..."></textarea>
+        </div>
+        <button class="btn btn-primary" style="align-self:flex-start" onclick="handleSend()">
+          Send message
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2L11 13M22 2L15 22 11 13 2 9 22 2z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ────────────────────────────── -->
+<footer>
+  <p>Designed &amp; built by <span>Alex Rivera</span> · 2025 · Made with ☕ &amp; curiosity</p>
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
