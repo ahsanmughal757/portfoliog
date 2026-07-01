@@ -321,22 +321,44 @@
       </div>
 
       <div class="contact-form">
-        <div class="form-group">
-          <label for="name">Name</label>
-          <input type="text" id="name" placeholder="Your name" />
+        <form onsubmit="return handleSend(event)" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+            <span class="form-error" id="name-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+            <span class="form-error" id="email-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Tell me about your project..." required></textarea>
+            <span class="form-error" id="message-error"></span>
+          </div>
+          <button class="btn btn-primary" style="align-self:flex-start" id="send-btn" type="submit">
+            Send message
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2L11 13M22 2L15 22 11 13 2 9 22 2z"/></svg>
+          </button>
+        </form>
+        <div class="contact-fallback" id="contact-fallback">
+          <div class="fallback-content">
+            <p class="fallback-heading">Message ready</p>
+            <p class="fallback-sub">
+              Your email client should open. If not, copy the message below or
+              <a href="mailto:ahsanmg1998@gmail.com" id="fallback-mailto-link">open in email client</a>.
+            </p>
+            <div class="fallback-body-group">
+              <label class="fallback-label">Message to send:</label>
+              <textarea class="fallback-textarea" id="fallback-text" readonly rows="8"></textarea>
+              <div class="fallback-actions">
+                <button class="btn btn-primary" id="copy-btn" type="button">Copy to clipboard</button>
+                <button class="btn" id="dismiss-fallback" type="button">Close</button>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" placeholder="your@email.com" />
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" placeholder="Tell me about your project..."></textarea>
-        </div>
-        <button class="btn btn-primary" style="align-self:flex-start" onclick="handleSend()">
-          Send message
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2L11 13M22 2L15 22 11 13 2 9 22 2z"/></svg>
-        </button>
       </div>
     </div>
   </div>

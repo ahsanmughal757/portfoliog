@@ -707,6 +707,101 @@
 
   .form-group textarea { min-height: 110px; }
 
+  /* ── FORM VALIDATION ──────────────────── */
+  .form-error {
+    font-size: 0.72rem;
+    color: #ef4444;
+    min-height: 1.2em;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  .has-error {
+    border-color: #ef4444 !important;
+  }
+
+  .has-error:focus {
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15) !important;
+  }
+
+  .btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  /* ── CONTACT FALLBACK ─────────────────── */
+  .contact-fallback {
+    display: none;
+    padding: 1.5rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+  }
+
+  .contact-fallback.visible {
+    display: block;
+    animation: fadeIn 0.3s ease;
+  }
+
+  .fallback-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .fallback-heading {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--accent);
+  }
+
+  .fallback-sub {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  .fallback-body-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .fallback-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  .fallback-textarea {
+    width: 100%;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    font-size: 0.85rem;
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    resize: none;
+    outline: none;
+    line-height: 1.6;
+  }
+
+  .fallback-actions {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
   /* ── FOOTER ─────────────────────────────── */
   footer {
     padding: 2rem 5%;
