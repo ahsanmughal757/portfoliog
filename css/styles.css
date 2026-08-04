@@ -346,7 +346,7 @@
   .badge-1 { top: 5%; right: -5%; animation: floatA 4s ease-in-out infinite; }
   .badge-2 { bottom: 15%; left: -8%; animation: floatB 5s ease-in-out infinite; }
   .badge-3 { top: 55%; right: -12%; animation: floatA 6s ease-in-out infinite 1s; }
-
+  .badge-4 { top: 20%; left: -8%; animation: floatA 6s ease-in-out infinite 1s; }
   @keyframes floatA {
     0%, 100% { transform: translateY(0); }
     50%       { transform: translateY(-10px); }
